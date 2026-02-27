@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { Countdown } from "@/components/countdown";
 import { Separator } from "@/components/ui/separator";
 
 export default function Home() {
@@ -48,6 +49,10 @@ export default function Home() {
               <span>20h</span>
             </div>
           </div>
+
+          <Separator className="w-16 bg-white/40" />
+
+          <Countdown />
         </div>
       </section>
 
